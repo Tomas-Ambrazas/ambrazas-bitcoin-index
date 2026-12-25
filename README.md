@@ -1,6 +1,8 @@
 # Ambrazas Bitcoin Index (ABI) · v0.1
 
-A lightweight BTC/USD closing-price range indicator by [Tomas Ambrazas](https://ambrazas.lt/). Lithuanian web app and Chrome Manifest V3 popup. No account, portfolio data or API keys required.
+[Atidaryti indeksą lietuviškai](https://ambrazas.lt/bitcoin/) · [Open the English dashboard](https://ambrazas.lt/en/bitcoin/)
+
+A lightweight BTC/USD closing-price range indicator by [Tomas Ambrazas](https://ambrazas.lt/). The live dashboard is available in Lithuanian and English. This repository includes the Lithuanian app and Chrome Manifest V3 popup. No account, portfolio data or API keys required.
 
 [Atsisiųsti „Chrome“ plėtinį (ZIP)](https://github.com/Tomas-Ambrazas/ambrazas-bitcoin-index/raw/refs/heads/main/ABI-Chrome.zip)
 
