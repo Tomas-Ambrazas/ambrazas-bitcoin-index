@@ -1,1 +1,19 @@
-{"manifest_version":3,"name":"Ambrazas Bitcoin Index","version":"0.1.0","description":"BTC/USD kainos vieta 90 ir 200 dienų intervaluose, 30 dienų ABI grafikas ir skaičiavimo metodika.","action":{"default_title":"Ambrazas Bitcoin Index","default_popup":"index.html"},"icons":{"16":"16.png","48":"48.png","128":"128.png"},"host_permissions":["https://api.exchange.coinbase.com/*"]}
+{
+  "manifest_version": 3,
+  "name": "Ambrazas Bitcoin Index",
+  "version": "0.1.1",
+  "description": "BTC/USD kainos vieta 90 ir 200 dienų intervaluose, 30 dienų ABI grafikas ir skaičiavimo metodika.",
+  "action": {
+    "default_title": "Ambrazas Bitcoin Index",
+    "default_popup": "index.html"
+  },
+  "icons": {
+    "16": "16.png",
+    "48": "48.png",
+    "128": "128.png"
+  },
+  "host_permissions": [
+    "https://api.exchange.coinbase.com/*"
+  ],
+  "homepage_url": "https://ambrazas.lt/bitcoin/"
+}

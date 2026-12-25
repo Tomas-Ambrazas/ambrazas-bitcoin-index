@@ -6,6 +6,18 @@ A lightweight BTC/USD closing-price range indicator by [Tomas Ambrazas](https://
 
 [Atsisiųsti „Chrome“ plėtinį (ZIP)](https://github.com/Tomas-Ambrazas/ambrazas-bitcoin-index/raw/refs/heads/main/ABI-Chrome.zip)
 
+## WordPress ir HTML
+
+[Atsisiųsti įskiepį „WordPress“ (ZIP)](https://github.com/Tomas-Ambrazas/ambrazas-bitcoin-index/raw/refs/heads/main/ABI-WordPress.zip)
+
+Įdiegę pridėkite trumpojo kodo bloką `[ambrazas_bitcoin_index]` arba `[ambrazas_bitcoin_index lang="en"]`. Kitose svetainėse įterpkite:
+
+```html
+<iframe title="Ambrazas Bitcoin Index" src="https://ambrazas.lt/bitcoin/widget.html" width="100%" height="230" loading="lazy" referrerpolicy="no-referrer" style="border:0"></iframe>
+```
+
+For English use `https://ambrazas.lt/en/bitcoin/widget.html`. The frame connects to ambrazas.lt and Coinbase Exchange. See [external services](wordpress/ambrazas-bitcoin-index/readme.txt) and [extension privacy](store/PRIVACY.md).
+
 ## Ką rodo skaičius?
 
 ABI parodo paskutinės užbaigtos UTC dienos bitkoino uždarymo kainos vietą dviejuose istoriniuose intervaluose. Jis nematuoja nuotaikų, neprognozuoja grąžos ir nėra Tomo rekomendacija.
@@ -16,7 +28,7 @@ Kiekvieno laikotarpio balas yra 100 × (paskutinė kaina − minimumas) / (maksi
 - 25–74 vidurinė dalis
 - 75–100 viršutinė dalis
 
-30 taškų grafikui reikia 229 užbaigtų dienų iš [Coinbase Exchange](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-candles). Jei duomenų trūksta, kortelė nerodoma. Rezultatas atnaujinamas atidarius programą arba paspaudus atnaujinimo mygtuką. Skirtingų biržų rezultatai gali skirtis.
+30 taškų grafikui reikia 229 užbaigtų dienų iš [Coinbase Exchange](https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-candles). Jei duomenų trūksta, kortelė nerodoma. Rezultatas atnaujinamas atidarius programą, paspaudus atnaujinimo mygtuką arba pasikeitus UTC dienai matomame lange. Pokytis nuo 200 dienų maksimumo rodomas atskirai ir ABI balo nekeičia. Skirtingų biržų rezultatai gali skirtis.
 
 ## Bandymas
 

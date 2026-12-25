@@ -6,7 +6,7 @@
 <link rel="icon" href="192.png"><link rel="apple-touch-icon" href="192.png">
 <link rel="stylesheet" href="style.css"><script defer src="score.js"></script><script defer src="app.js"></script>
 </head><body><main>
-<header><a href="https://ambrazas.lt/" target="_blank" rel="noopener">TA <span>AMBRAZAS</span></a><button id="refresh">↻ Atnaujinti</button></header>
+<header><a href="https://ambrazas.lt/bitcoin/" target="_blank" rel="noopener">TA <span>AMBRAZAS</span></a><button id="refresh">↻ Atnaujinti</button></header>
 <h1>Ambrazas Bitcoin Index</h1>
 <p id="status" role="status">Gaunami BTC duomenys…</p>
 <section id="panel" hidden>
@@ -19,11 +19,11 @@
 <path id="area" fill="url(#shade)"/><path id="line" stroke="#76e3f6" stroke-width="2.5" fill="none"/></svg>
 <div class="row"><small>ABI per 30 dienų</small><small id="range"></small></div></article>
 <div class="row stats"><div>90 d. pozicija<b id="short"></b></div><div>200 d. pozicija<b id="long"></b></div><div>7 d. pokytis<b id="change"></b></div></div>
-<button id="share">Kopijuoti rezultatą</button><textarea hidden readonly id="copy" aria-label="Rezultatas"></textarea>
+<p id="draw"></p><button id="share">Kopijuoti rezultatą</button><textarea hidden readonly id="copy" aria-label="Rezultatas"></textarea>
 </section>
 <details><summary>Kaip apskaičiuojamas ABI?</summary>
 <p>Imame paskutinę užbaigtą UTC dieną. Jos uždarymo kainą lyginame su mažiausia ir didžiausia 90 bei 200 dienų uždarymo kaina. Abu laikotarpiai apima ir paskutinę dieną.</p>
 <p>Vieta intervale = 100 × (kaina − minimumas) / (maksimumas − minimumas). Kai kainos vienodos, skiriame 50. ABI yra abiejų rezultatų vidurkis, suapvalintas iki sveiko skaičiaus.</p>
 <p>0–24 reiškia apatinę dalį, 25–74 vidurinę, 75–100 viršutinę. Pokytį rodome indekso punktais. Grafike kiekvienai dienai skaičiuojame to meto ABI.</p></details>
-<footer>Šaltinis – <a href="https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-candles" target="_blank" rel="noopener nofollow">Coinbase Exchange</a>. Skaičiavimas v0.1. Indeksas nerodo būsimos kainos ir nėra rekomendacija pirkti ar parduoti.<p><a href="https://ambrazas.lt/" target="_blank" rel="noopener">Tomas Ambrazas ↗</a></p></footer>
+<footer>Šaltinis – <a href="https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-candles" target="_blank" rel="noopener nofollow">Coinbase Exchange</a>. Skaičiavimas v0.1. Indeksas nerodo būsimos kainos ir nėra rekomendacija pirkti ar parduoti.<p><a href="https://ambrazas.lt/" target="_blank" rel="noopener">Tomas Ambrazas ↗</a> · <a href="https://ambrazas.lt/bitcoin/" target="_blank" rel="noopener">Grafikas ir privatumas</a></p></footer>
 </main></body></html>
